@@ -1,0 +1,6 @@
+.DS_Store
+._*
+*.icloud
+.*.icloud
+__pycache__/
+*.pyc
