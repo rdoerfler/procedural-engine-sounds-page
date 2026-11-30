@@ -1,8 +1,8 @@
 {
-  "retrieved_at": "2026-11-23T17:34:13.522852+00:00",
+  "retrieved_at": "2026-11-30T18:35:14.818578+00:00",
   "totals": {
-    "downloads_all_time": 14824,
-    "hugging_face_downloads_last_30_days": 2211
+    "downloads_all_time": 14936,
+    "hugging_face_downloads_last_30_days": 2098
   },
   "metric_notes": {
     "downloads_all_time": "Sum of the all-time download counters reported by each release platform. It is not deduplicated across platforms.",
@@ -12,15 +12,15 @@
     "Hugging Face (original)": {
       "url": "https://huggingface.co/api/datasets/rdoerfler/procedural-engine-sounds?expand=downloads&expand=downloadsAllTime",
       "metrics": {
-        "downloads_last_30_days": 2144,
-        "downloads_all_time": 7888
+        "downloads_last_30_days": 2038,
+        "downloads_all_time": 7993
       }
     },
     "Hugging Face (copy)": {
       "url": "https://huggingface.co/api/datasets/huggingbear12/procedural-engine-sounds?expand=downloads&expand=downloadsAllTime",
       "metrics": {
-        "downloads_last_30_days": 67,
-        "downloads_all_time": 4244
+        "downloads_last_30_days": 60,
+        "downloads_all_time": 4251
       }
     },
     "Zenodo": {
@@ -28,8 +28,8 @@
       "metrics": {
         "downloads_all_time": 2692,
         "unique_downloads_all_time": 129,
-        "views_all_time": 645,
-        "unique_views_all_time": 581
+        "views_all_time": 663,
+        "unique_views_all_time": 599
       }
     }
   }
